@@ -1,8 +1,8 @@
 {
-  "androidVersion": "1.0.55",
-  "androidVersionCode": 55,
-  "forceUpdate": false,
-  "minVersionCode": 1,
+  "androidVersion": "1.0.64",
+  "androidVersionCode": 64,
+  "forceUpdate": true,
+  "minVersionCode": 64,
   "title": "Time to update",
   "message": "Please update to the latest version on the Play Store to continue using the app",
   "messageHi": "कृपया ऐप इस्तेमाल जारी रखने के लिए प्ले स्टोर से लेटेस्ट वर्शन अपडेट करें।"
