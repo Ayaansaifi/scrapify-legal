@@ -3,148 +3,329 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - Scrapify (com.kabadiwala.app)</title>
-  <meta name="description" content="Scrapify Privacy Policy v5.2 — Email verification, Local Workers, ratings, push (Expo/FCM), Appwrite, Cloudflare R2, location, chat, Google Play Data Safety, account deletion, DPDP Act 2023." />
+  <title>Privacy Policy — Scrapify (com.kabadiwala.app)</title>
+  <meta name="description" content="Scrapify Privacy Policy v5.3 — Google Play Data Safety, Indian DPDP Act 2023 compliance, Appwrite Cloud, Cloudflare R2, Expo/FCM push tokens, foreground-only location, and self-serve account deletion." />
+  <link rel="canonical" href="https://ayaansaifi.github.io/scrapify-legal/privacy_policy.html" />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.65; max-width: 820px; margin: 0 auto; padding: 24px; background: #f5f5f5; color: #1f2937; }
-    .container { background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
-    h1 { color: #059669; margin-top: 0; }
-    h2 { color: #111827; font-size: 1.15rem; margin-top: 1.75rem; }
-    h3 { color: #374151; font-size: 1rem; margin-top: 1.1rem; }
-    .meta { color: #6b7280; font-size: .95rem; }
-    a { color: #2563eb; }
-    ul, ol { padding-left: 1.2rem; }
-    .note { background: #ecfdf5; border: 1px solid #a7f3d0; padding: 12px 14px; border-radius: 8px; margin: 16px 0; }
-    .warn { background: #fffbeb; border: 1px solid #fcd34d; padding: 12px 14px; border-radius: 8px; margin: 16px 0; }
+    :root {
+      --primary: #059669;
+      --primary-dark: #047857;
+      --primary-soft: #ecfdf5;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+      line-height: 1.68;
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+    }
+    .hero {
+      background: linear-gradient(135deg, #047857 0%, #059669 55%, #10b981 100%);
+      color: #ffffff;
+      padding: 36px 36px 30px;
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      letter-spacing: 0.2px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 1.9rem; line-height: 1.25; }
+    .hero p { margin: 0; color: rgba(255, 255, 255, 0.92); font-size: 0.96rem; }
+    .body-wrap { padding: 28px 36px 40px; }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 14px;
+      background: #f1f5f9;
+      border-radius: 12px;
+      margin-bottom: 24px;
+    }
+    .toc a {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #0f172a;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .toc a:hover { border-color: var(--primary); color: var(--primary); }
+    h2 {
+      color: var(--ink);
+      font-size: 1.2rem;
+      margin-top: 2rem;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+    h3 { color: #1e293b; font-size: 1rem; margin-top: 1.15rem; margin-bottom: 0.35rem; }
+    p, li { color: #334155; font-size: 0.96rem; }
+    ul, ol { padding-left: 1.25rem; }
+    li { margin-bottom: 6px; }
+    a { color: #0284c7; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 5px; font-size: 0.88em; color: #0f172a; }
+    .note {
+      background: var(--primary-soft);
+      border: 1px solid #a7f3d0;
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 18px 0;
+      color: #064e3b;
+      font-size: 0.95rem;
+    }
+    .warn {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-left: 4px solid #d97706;
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin: 18px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f8fafc; color: var(--ink); font-weight: 700; }
+    .footer-links {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.92rem;
+    }
+    @media (max-width: 640px) {
+      .hero, .body-wrap { padding: 22px 18px; }
+      .hero h1 { font-size: 1.5rem; }
+      table { font-size: 0.82rem; }
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>Privacy Policy — Scrapify</h1>
-    <p class="meta">Last Updated: August 10, 2026 · Version <strong>5.2</strong> · Android package: <strong>com.kabadiwala.app</strong></p>
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge">Version 5.3</span>
+        <span class="badge">Updated: December 14, 2026</span>
+        <span class="badge">Package: com.kabadiwala.app</span>
+        <span class="badge">DPDP Act 2023 Ready</span>
+      </div>
+      <h1>Privacy Policy — Scrapify</h1>
+      <p>Written in plain language for transparency: exactly what data Scrapify collects, why each permission exists, how data is protected, and how you control or delete it anytime.</p>
+    </header>
 
-    <p>Hi — this is Scrapify’s privacy policy, written in plain language so you know exactly what happens to your data.</p>
-    <p>Scrapify is a marketplace and local-services discovery app. You can sell scrap, find kabadiwalas (including <strong>email-verified</strong> and admin-verified dealers), post legal classified ads, chat with buyers/dealers/workers, share short status updates, request home services, and create a <strong>Local Worker</strong> profile (skills, rates, work photos) so nearby customers can find you. We are a <strong>technology platform</strong> — we connect people; we do not buy your scrap or employ local workers ourselves.</p>
-    <p>This policy covers the mobile app, web app, and related services. It is meant to meet <strong>Google Play</strong> requirements (Privacy Policy URL, Data Safety, account deletion, permissions) and applicable Indian law, including the <strong>Digital Personal Data Protection Act, 2023</strong> where it applies.</p>
-    <p>If you do not agree, please do not create an account or use the app.</p>
+    <main class="body-wrap">
+      <nav class="toc" aria-label="Section navigation">
+        <a href="#who-we-are">1. Contact &amp; Scope</a>
+        <a href="#data-collected">2. Data Collected</a>
+        <a href="#storage">3. Photos &amp; R2 Storage</a>
+        <a href="#permissions">4. Permissions Matrix</a>
+        <a href="#data-safety">5. Play Data Safety</a>
+        <a href="#sharing">6. Third Parties</a>
+        <a href="#deletion">7. Account Deletion</a>
+        <a href="#security">8. Security</a>
+        <a href="#dpdp">9. DPDP Rights</a>
+        <a href="#disclaimer">10. Platform Disclaimer</a>
+      </nav>
 
-    <h2>1. Who we are &amp; how to reach us</h2>
-    <ul>
-      <li>Support email: <a href="mailto:ayaansaifi965036@gmail.com">ayaansaifi965036@gmail.com</a></li>
-      <li>Account deletion help: <a href="delete_account.html">delete_account.html</a></li>
-      <li>Terms: <a href="terms_of_service.html">terms_of_service.html</a> · Disclaimer: <a href="disclaimer.html">disclaimer.html</a></li>
-    </ul>
-    <p>We aim to reply to privacy requests within <strong>7 business days</strong>.</p>
+      <p>Scrapify (<strong>com.kabadiwala.app</strong>) is a Made-in-India digital marketplace and local-services discovery platform across Android, iOS, and Web. You can check daily Mandi scrap rates, discover nearby kabadiwalas, post legal classified ads, chat with buyers/dealers/workers, share 24-hour status updates, request home/acoustic services, and publish an optional Local Worker profile.</p>
+      <p><strong>Scrapify is strictly an enabling technology platform</strong> — we connect people; we do not buy your scrap, employ local workers, or process payments between users.</p>
 
-    <h2>2. What data we collect — and why</h2>
-    <p>We only collect what we need to run the features you use.</p>
+      <div class="note">
+        <strong>Zero Data Sale &amp; Zero Financial PINs:</strong> We do <strong>not</strong> sell personal data to data brokers, do <strong>not</strong> track background location, do <strong>not</strong> share location with ad networks, and never ask for bank passwords, UPI PINs, or card CVVs.
+      </div>
 
-    <h3>Account (required to sign up)</h3>
-    <p><strong>What:</strong> name, email, phone, password or email OTP, role (user or dealer), optional address/city/area, optional profile photo, dealer business details, and <strong>email-verification status</strong> (<code>isEmailVerified</code>).</p>
-    <p><strong>Why:</strong> create your login, prove you own the email (6-digit code sent to your inbox after signup), show a <strong>Verified</strong> / <strong>Verified Dealer</strong> badge on your public profile, and list dealers in the directory.</p>
-    <p><strong>How:</strong> Auth and profile documents are stored in <strong>Appwrite Cloud</strong>. Signup verification and OTP login use Appwrite email tokens (6-digit codes). Passwords are handled by Appwrite. Until you verify email, the Verified badge is not shown.</p>
+      <h2 id="who-we-are">1. Data Fiduciary &amp; Grievance Contact</h2>
+      <ul>
+        <li><strong>Privacy &amp; Grievance Desk Email:</strong> <a href="mailto:ayaansaifi965036@gmail.com">ayaansaifi965036@gmail.com</a></li>
+        <li><strong>Official Legal Portal:</strong> <a href="privacy_policy.html">Privacy Policy</a> · <a href="delete_account.html">Delete Account</a> · <a href="terms_of_service.html">Terms of Service</a> · <a href="disclaimer.html">Disclaimer</a></li>
+        <li><strong>Response SLA:</strong> All privacy, correction, consent-withdrawal, and account-deletion requests are acknowledged and addressed within <strong>7 business days</strong>.</li>
+      </ul>
 
-    <h3>Local Workers (optional — same login)</h3>
-    <p><strong>What:</strong> skills/categories, worker bio, experience, rate/charges text, availability flag, working hours, up to 10 work-sample photos.</p>
-    <p><strong>Why:</strong> so nearby customers can browse the Local Workers directory and contact you via in-app chat, or Call/WhatsApp when phone visibility allows.</p>
-    <p><strong>How:</strong> stored on your users profile in Appwrite; work photos on Cloudflare R2. Turning off worker profile sets <code>isLocalWorker</code> off and hides you from the directory.</p>
+      <h2 id="data-collected">2. What Data We Collect &amp; Why</h2>
 
-    <h3>Ratings &amp; reviews</h3>
-    <p>Star ratings (and optional short comments) about dealers/sellers/workers, plus public averages. Typically one review per reviewer→target, stored in Appwrite.</p>
+      <h3>Account &amp; Verification (Required to Register)</h3>
+      <p><strong>Data:</strong> Name, email address, phone number, password or 6-digit email OTP, account role (<code>user</code> or <code>dealer</code>), optional city/area/address, optional avatar, dealer shop info, and email-verification status (<code>isEmailVerified</code>).</p>
+      <p><strong>Why &amp; How:</strong> Creates your account, verifies email ownership via a 6-digit code, unlocks Verified / Verified Dealer badges, and powers directory listings. Stored in <strong>Appwrite Cloud</strong>; passwords are salted/hashed by Appwrite and never readable in plaintext.</p>
 
-    <h3>Marketplace ads &amp; scrap rates</h3>
-    <p>Title, description, category, brand/model, price, city/area text, photos, published scrap rates — for legal items only. Listings in Appwrite; photos on R2.</p>
+      <h3>Local Workers Directory (Optional — Same Login)</h3>
+      <p><strong>Data:</strong> Trade skills, bio, experience, rate text, availability flag, working hours, and up to 10 work-sample photos.</p>
+      <p><strong>Control:</strong> Turning off your worker profile sets <code>isLocalWorker</code> off and hides your listing from the Local Workers directory. Photos can be removed anytime.</p>
 
-    <h3>Chat &amp; status</h3>
-    <p>Text messages, optional chat images, status/story images and captions, optional online/busy/offline status. Messages/rooms in Appwrite with participant-level permissions where configured; images on R2 or legacy Storage. Status typically expires ~24 hours.</p>
+      <h3>Marketplace Ads, Scrap Rates &amp; Ratings</h3>
+      <p>Listing title, description, category, brand/model, price, city/area, item photos, dealer scrap rate cards, and user star ratings/reviews (generally one review per reviewer-target pair).</p>
 
-    <h3>Order / pickup requests</h3>
-    <p>Name, phone, city, approximate weight, note — usually opens WhatsApp or email. That conversation follows WhatsApp/email policies.</p>
+      <h3>In-App Chat, Status Stories &amp; Pickup Requests</h3>
+      <p>Text messages, optional chat images, ~24-hour status stories, optional online/busy/offline status, and pickup inquiry notes (which usually launch WhatsApp or email under their respective privacy policies).</p>
 
-    <h3>Location (optional)</h3>
-    <p>Approximate GPS and reverse-geocoded city/area <strong>only while the app is in use (foreground)</strong> — to sort nearby dealers, ads, and <strong>Local Workers</strong>. <strong>No background location.</strong> Deny GPS anytime and pick a city manually.</p>
+      <h3>Location (Optional, Foreground Only)</h3>
+      <p>Approximate GPS coordinates and reverse-geocoded city/area <strong>only while the app is open</strong> to sort nearby dealers, ads, and workers. <strong>Zero background location tracking</strong> (<code>ACCESS_BACKGROUND_LOCATION</code> is explicitly blocked). You can deny GPS anytime and choose a city manually.</p>
 
-    <h3>Device &amp; safety</h3>
-    <p>App version, device/OS, theme, crash/diagnostic logs, and an <strong>Expo push token</strong> if you allow notifications. Push delivery uses <strong>Expo</strong> and <strong>Firebase Cloud Messaging (FCM)</strong> on Android for chat, marketplace alerts, and other opted-in alerts. Turning Push Notifications OFF (or logging out) clears your token from our database and chat rooms. Reports and blocks help reduce spam/fraud/harassment.</p>
+      <h3>Device, Diagnostics &amp; Push Notifications</h3>
+      <p>App version, OS/device model, theme choice, crash logs, safety blocks/reports, and an <strong>Expo Push Token</strong> (if notifications are enabled) delivered via Expo &amp; Google Firebase Cloud Messaging (FCM). Disabling Push Notifications in Settings or logging out clears your push token from your profile and chat rooms.</p>
 
-    <div class="note">We do <strong>not</strong> ask for bank passwords, UPI PINs, or full card CVV. We do <strong>not</strong> sell personal data to data brokers or use location for third-party ad networks.</div>
+      <h2 id="storage">3. Photos &amp; Storage Architecture (Cloudflare R2 + Appwrite)</h2>
+      <ol>
+        <li>Images are compressed and resized locally on your device before upload to save data.</li>
+        <li>Your authenticated session obtains a short-lived Appwrite JWT upload authorization.</li>
+        <li>Images upload over HTTPS/TLS to <strong>Cloudflare R2</strong> via our upload worker (older legacy files may reside in Appwrite Storage).</li>
+        <li>Public ads, avatars, status updates, and Local Worker gallery photos are visible to users; chat images are scoped to chat participants. Deleting items or your account removes reachable files.</li>
+      </ol>
 
-    <h2>3. Photos &amp; storage (Cloudflare R2 + Appwrite)</h2>
-    <ol>
-      <li>The app compresses the image on your device.</li>
-      <li>After sign-in, a short-lived upload permission is created (Appwrite JWT).</li>
-      <li>The file is uploaded to <strong>Cloudflare R2</strong>; a public HTTPS URL is saved with your listing/profile/worker/chat/status record.</li>
-      <li>Older uploads may still live in Appwrite Storage (legacy).</li>
-    </ol>
-    <p>Public ads, status, and Local Worker profiles are visible to other users; chat images are meant for people in that chat. Account deletion removes associated images where we can reach them (including worker work photos).</p>
+      <h2 id="permissions">4. Permissions &amp; Control Matrix</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Required?</th>
+            <th>Purpose &amp; Privacy Guardrail</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Location (Foreground)</strong></td>
+            <td>Optional</td>
+            <td>Sorts nearby dealers, ads, and Local Workers while app is open. Background location is blocked; manual city selection always works.</td>
+          </tr>
+          <tr>
+            <td><strong>Camera &amp; Photo Picker</strong></td>
+            <td>Optional</td>
+            <td>Takes or selects photos you explicitly upload. Broad storage/media permissions (<code>READ_MEDIA_IMAGES</code>, <code>READ_EXTERNAL_STORAGE</code>) are blocked in our Android manifest in favor of the system photo picker.</td>
+          </tr>
+          <tr>
+            <td><strong>Notifications (Expo/FCM)</strong></td>
+            <td>Optional</td>
+            <td>Chat messages and rate/saved-search alerts. Turn OFF in-app Settings or OS Settings anytime; logout clears tokens.</td>
+          </tr>
+          <tr>
+            <td><strong>Biometric / Face ID</strong></td>
+            <td>Optional</td>
+            <td>Unlocks optional App Lock via OS hardware APIs. Biometric templates never leave your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Internet &amp; Vibrate</strong></td>
+            <td>Required (Internet)</td>
+            <td>Loads live scrap rates, dealers, workers, ads, and real-time chat over HTTPS/TLS.</td>
+          </tr>
+        </tbody>
+      </table>
 
-    <h2>4. How we use information</h2>
-    <ul>
-      <li>Create and secure accounts (login, OTP, email verification code)</li>
-      <li>Show <strong>Verified</strong> / <strong>Verified Dealer</strong> badges after email ownership is confirmed</li>
-      <li>Show dealers, ads, Local Worker profiles, catalogs, rates, and status</li>
-      <li>Sort nearest dealers / ads / workers when location or city is available</li>
-      <li>Run chat, blocks, reports, and ratings</li>
-      <li>Optional push notifications</li>
-      <li>Moderate prohibited content; legal compliance</li>
-    </ul>
+      <h2 id="data-safety">5. Google Play Data Safety Alignment</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Collected Data</th>
+            <th>Purpose</th>
+            <th>Encrypted &amp; Deletable</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personal Info</td>
+            <td>Name, email, phone, optional city</td>
+            <td>Account management, verification, directory</td>
+            <td>Yes (HTTPS/TLS + Delete Account)</td>
+          </tr>
+          <tr>
+            <td>Photos</td>
+            <td>Profile, ad, worker, chat &amp; status images</td>
+            <td>App functionality</td>
+            <td>Yes (HTTPS/TLS + Delete Account)</td>
+          </tr>
+          <tr>
+            <td>Messages</td>
+            <td>In-app chat text</td>
+            <td>App functionality</td>
+            <td>Yes (HTTPS/TLS + Delete Account)</td>
+          </tr>
+          <tr>
+            <td>Approximate Location</td>
+            <td>Foreground city / GPS (optional)</td>
+            <td>Nearby discovery</td>
+            <td>Yes (Optional + Manual Override)</td>
+          </tr>
+          <tr>
+            <td>Device / App Diagnostics</td>
+            <td>Expo Push Token, crash logs, blocks/reports</td>
+            <td>Notifications, safety, bug fixes</td>
+            <td>Yes (Never sold or used for ad tracking)</td>
+          </tr>
+        </tbody>
+      </table>
 
-    <h2>5. Who we share data with</h2>
-    <ul>
-      <li>Other users you interact with (public profile including Verified badge when email is verified, ads, worker skills/bio/rates/photos, messages/status, public rating averages)</li>
-      <li>Dealers/sellers/workers you choose to contact</li>
-      <li><strong>Appwrite Cloud</strong> · <strong>Cloudflare R2 + Worker</strong> · <strong>Expo / FCM</strong> (if push enabled)</li>
-      <li>WhatsApp / phone / email when you tap those buttons — Call/WhatsApp only when phone visibility allows; otherwise use in-app Chat</li>
-      <li>Authorities when legally required</li>
-    </ul>
+      <h2 id="sharing">6. Third-Party Infrastructure Providers</h2>
+      <ul>
+        <li><strong>Appwrite Cloud:</strong> Authentication, email OTP/verification, database records, and legacy storage.</li>
+        <li><strong>Cloudflare R2 &amp; Worker:</strong> Encrypted image upload &amp; CDN delivery.</li>
+        <li><strong>Expo Push &amp; Google FCM:</strong> Push notification delivery when opted in.</li>
+        <li><strong>User-Initiated External Apps:</strong> Phone dialer, WhatsApp, email clients, and Google Play Store operate under their own privacy policies once opened. Phone numbers are shared only if your profile phone visibility setting permits.</li>
+        <li><strong>Legal Requests:</strong> Disclosed only when strictly required by valid Indian law or court order.</li>
+      </ul>
 
-    <h2>6. Google Play Data Safety (summary for Console)</h2>
-    <p>May collect: personal info (name, email, phone); photos you upload (including Local Worker work samples); messages; approximate location (optional); app activity; device/push IDs; crash/diagnostics.</p>
-    <p><strong>Purposes:</strong> App functionality, Account management, Fraud prevention, Diagnostics (not advertising sale).</p>
-    <p><strong>Encrypted in transit:</strong> Yes (HTTPS/TLS). <strong>Deletion:</strong> Settings → Delete Account + this site’s deletion page. Data is not sold.</p>
+      <h2 id="deletion">7. Retention &amp; Permanent Account Deletion</h2>
+      <p>We retain your data only while your account is active.</p>
+      <ul>
+        <li><strong>Self-Serve In-App Deletion:</strong> Open <strong>Profile → Settings → Danger Zone → Delete Account → Confirm</strong>. This deletes your Appwrite Auth account and reachable data: profile, marketplace ads &amp; R2 photos, Local Worker profile &amp; work photos, stories, rates, favorites, blocks/reports, linked chat rooms/messages, and related reviews where reachable. Backups purge within <strong>30 days</strong>.</li>
+        <li><strong>Web / Email Deletion:</strong> If you cannot open the app, email <a href="mailto:ayaansaifi965036@gmail.com?subject=Account%20Deletion%20Request">ayaansaifi965036@gmail.com</a> from your registered email or view <a href="delete_account.html">full deletion instructions</a>.</li>
+      </ul>
 
-    <h2>7. Permissions — why each exists</h2>
-    <ul>
-      <li><strong>Location (optional):</strong> nearby dealers, ads, and Local Workers; foreground only.</li>
-      <li><strong>Camera / Photos (optional):</strong> profile, ads, worker work samples, chat, status — system photo picker preferred.</li>
-      <li><strong>Notifications (optional):</strong> chat, marketplace alerts, and updates via Expo + FCM. Turn off in-app or in system Settings; logout clears tokens.</li>
-      <li><strong>Biometric App Lock (optional):</strong> templates stay on-device — we never receive them.</li>
-      <li><strong>Internet:</strong> sync account, ads, workers, chat, images.</li>
-    </ul>
+      <h2 id="security">8. Security &amp; Children’s Privacy</h2>
+      <p>All network traffic enforces <strong>HTTPS/TLS</strong> (<code>usesCleartextTraffic = false</code> on Android), authenticated sessions, and document-level access permissions. Protect your password and never share OTPs or banking PINs.</p>
+      <p>Scrapify is strictly for users aged <strong>13+</strong>. We do not knowingly collect data from children under 13; guardians may email us for immediate removal.</p>
 
-    <h2>8. Marketplace rules</h2>
-    <p>Only approved categories are allowed (scrap, legal second-hand goods, home services, lawful Local Worker skills). Illegal or restricted items must not be posted. Users are responsible for what they post and for offline deals; use Report / Block tools.</p>
+      <h2 id="dpdp">9. Your Rights Under India’s DPDP Act, 2023</h2>
+      <p>As a Data Principal, you have the right to access a summary of your data, correct inaccurate details in-app, permanently erase your account, withdraw consent for optional permissions (Location, Notifications, Camera, Worker visibility, Phone visibility), and file grievances with our Privacy Desk at <a href="mailto:ayaansaifi965036@gmail.com">ayaansaifi965036@gmail.com</a> (7 business days target SLA).</p>
 
-    <h2>9. Retention &amp; account deletion</h2>
-    <p>Data is kept while your account is active.</p>
-    <p><strong>In app:</strong> Profile → Settings → Danger Zone → Delete Account → confirm. This deletes your Appwrite auth account and associated data we can reach (listings/photos, Local Worker work photos, stories, rates, favorites, blocks/reports, chat rooms/messages linked to you, related reviews where possible). Backups/legal holds may take up to <strong>30 days</strong>.</p>
-    <p>If in-app delete fails, email <a href="mailto:ayaansaifi965036@gmail.com?subject=Account%20Deletion%20Request">ayaansaifi965036@gmail.com</a> from your registered address. Full steps: <a href="delete_account.html">Delete Account</a>.</p>
+      <h2 id="disclaimer">10. Marketplace Rules &amp; Platform Disclaimer</h2>
+      <div class="warn">
+        <p><strong>IMPORTANT PLATFORM DISCLAIMER:</strong> Scrapify is strictly a technology platform connecting independent users, scrap dealers, and local workers. Pricing, weights, pickups, service quality, payments, and in-person meetings occur strictly between the parties at their own risk. To the fullest extent permitted by law, <strong>Scrapify / Kabadiwala and its owners are NOT responsible and NOT liable</strong> for any fraud, theft, harassment, accident, dispute, injury, or loss.</p>
+        <p style="margin-bottom:0;"><strong>महत्वपूर्ण अस्वीकरण:</strong> Scrapify केवल एक जोड़ने वाला प्लेटफ़ॉर्म है। डील, पेमेंट, पिकअप और काम यूज़र्स के बीच अपने जोखिम पर होते हैं — अगर इस ऐप के ज़रिए आपके साथ कुछ भी होता है, तो हम क़ानून की अधिकतम सीमा तक ज़िम्मेदार नहीं हैं।</p>
+      </div>
 
-    <h2>10. Security</h2>
-    <p>HTTPS/TLS, authenticated sessions, and document permissions where configured (e.g. chat limited to the two participants). No method is 100% secure — use a strong password and never share OTPs.</p>
+      <h2>11. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy as features or Indian/Play Store regulations evolve. The version badge and Updated date reflect the current active policy, kept synchronized with the in-app Privacy screen.</p>
 
-    <h2>11. Children</h2>
-    <p>Scrapify is not directed to children under <strong>13</strong>. You must confirm minimum age at signup. Contact us to remove any such data.</p>
-
-    <h2>12. Your rights (DPDP / applicable law)</h2>
-    <p>Subject to law: access, correction, deletion, and withdrawal of consent for optional permissions. Email <a href="mailto:ayaansaifi965036@gmail.com">ayaansaifi965036@gmail.com</a>. We aim to respond within 7 business days.</p>
-
-    <h2>13. Third-party links</h2>
-    <p>WhatsApp, dialer, email, Play Store, and other external apps have their own policies. We are not responsible for those services.</p>
-
-    <h2>14. Platform disclaimer</h2>
-    <div class="warn">
-      <p><strong>IMPORTANT:</strong> Scrapify is only a connecting platform. Deals, payments, pickups, chats, Local Worker jobs, and meetings are between you and the other person at your own risk.</p>
-      <p>If anything happens to you through this app involving another user, dealer, seller, or local worker (fraud, theft, harassment, accidents, disputes, injury, loss, etc.), <strong>Scrapify / Kabadiwala and its owners are NOT responsible and NOT liable</strong>, to the maximum extent permitted by law.</p>
-      <p><strong>हिंदी:</strong> अगर इस ऐप के ज़रिए आपके साथ कुछ भी होता है, तो हम क़ानून की अधिकतम सीमा तक ज़िम्मेदार नहीं हैं।</p>
-    </div>
-    <p>See <a href="terms_of_service.html">Terms</a> and <a href="disclaimer.html">Disclaimer</a>.</p>
-
-    <h2>15. Changes</h2>
-    <p>We may update this policy. The Last Updated date and version will change. The in-app Privacy Policy should match this web copy for Play Store listing.</p>
-
-    <h2>16. Contact</h2>
-    <p>Email: <a href="mailto:ayaansaifi965036@gmail.com">ayaansaifi965036@gmail.com</a></p>
+      <div class="footer-links">
+        <a href="delete_account.html">Delete Account</a>
+        <a href="terms_of_service.html">Terms of Service</a>
+        <a href="disclaimer.html">Platform Disclaimer</a>
+        <a href="mailto:ayaansaifi965036@gmail.com">Email Privacy Support</a>
+      </div>
+    </main>
   </div>
 </body>
 </html>
